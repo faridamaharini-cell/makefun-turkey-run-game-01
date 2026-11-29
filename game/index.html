@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Dash — Turkey Escape</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <header id="topbar">
+    <h1 id="gameTitle">GOBBLE DASH</h1>
+    <p id="tagline">A turkey's great escape — yard to kitchen, outrun the farmer!</p>
+  </header>
+  <div id="stage">
+    <canvas id="game" width="960" height="540" tabindex="0"
+      aria-label="Gobble Dash game canvas"></canvas>
+    <div id="hud" aria-live="polite">
+      <span id="hudScore">Score 0</span>
+      <span id="hudDistance">Distance 0m</span>
+      <span id="hudLives">Lives ♥♥♥</span>
+      <span id="hudStage">Stage 1 · Farmyard</span>
+      <span id="hudAlert">Farmer: calm</span>
+    </div>
+    <div id="controls">
+      <button id="btnStart" type="button">▶ Start / Restart (Enter)</button>
+      <button id="btnSound" type="button">🔊 Sound: On (M)</button>
+      <button id="btnHelp" type="button">? How to play</button>
+    </div>
+    <p id="helpText" hidden>
+      Move: WASD / Arrow keys or click a spot to waddle there. Jump: Space (hop over
+      knives &amp; puddles). Dash: Shift (quick dodge). Hide: H near a haystack (yard)
+      or a cupboard (kitchen) — the farmer loses your scent. Grab corn for points.
+      Reach the gate to enter the kitchen, then slip out the window to escape!
+      Avoid the farmer, the hot oven and the carving knife. 3 lives.
+    </p>
+    <p id="hint">Move: WASD / Arrows · Jump: Space · Dash: Shift · Hide: H · Mute: M</p>
+  </div>
+  <footer id="foot">Gobble Dash — original autumn art &amp; sounds, drawn and
+  synthesized in code. No external assets.</footer>
+</div>
+<script src="src/config.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/farmer.js"></script>
+<script src="src/world.js"></script>
+<script src="src/render.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
